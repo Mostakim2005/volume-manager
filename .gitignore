@@ -11,3 +11,7 @@ local.properties
 /app/build
 *.jks
 *.keystore
+
+# CI logs & failure reports
+.ci-logs/
+.ci-report/
